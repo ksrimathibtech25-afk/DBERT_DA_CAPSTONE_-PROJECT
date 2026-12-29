@@ -221,3 +221,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# Local raw datasets & built databases
+data/raw/*.csv
+data/processed/*.db
+*.db
